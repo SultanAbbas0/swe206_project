@@ -1,5 +1,15 @@
 # Lab Resource Management System
 
+> Manage a university lab's teams, projects and machines: reserve equipment with automatic clash detection and see who uses the lab most. Built for the SWE 206 course at KFUPM.
+
+<p>
+  <img src="screenshots/2.png" width="30%" alt="Teams screen with members, projects and edit actions">
+  <img src="screenshots/5.png" width="30%" alt="Machine reservation list">
+  <img src="screenshots/6.png" width="30%" alt="Most Active leaderboard for members, teams, projects and machines">
+</p>
+
+**Stack:** Flutter, Riverpod 3, Firebase Auth, Cloud Firestore
+
 A cross-platform Flutter mobile application for managing lab resources — teams, projects, and machines — with a real-time Firebase backend and an analytics dashboard.
 
 ![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter)
@@ -159,7 +169,7 @@ This command authenticates with Firebase, lets you select the project (`swe206-p
 
 ```bash
 # 1. Clone the repo
-git clone <repo-url>
+git clone https://github.com/SultanAbbas0/swe206_project.git
 cd swe206_project
 
 # 2. Install dependencies
@@ -197,12 +207,12 @@ The app expects these top-level collections:
 
 ## Screenshots
 
-<img src="screenshots/1.png" alt="Description" width="25%">
-<img src="screenshots/2.png" alt="Description" width="25%">
-<img src="screenshots/3.png" alt="Description" width="25%">
-<img src="screenshots/4.png" alt="Description" width="25%">
-<img src="screenshots/5.png" alt="Description" width="25%">
-<img src="screenshots/6.png" alt="Description" width="25%">
+<img src="screenshots/1.png" alt="Login screen" width="25%">
+<img src="screenshots/2.png" alt="Teams screen" width="25%">
+<img src="screenshots/3.png" alt="Team member list" width="25%">
+<img src="screenshots/4.png" alt="Projects screen" width="25%">
+<img src="screenshots/5.png" alt="Machine reservation list" width="25%">
+<img src="screenshots/6.png" alt="Most Active leaderboard" width="25%">
 
 
 ---
